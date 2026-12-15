@@ -1,0 +1,189 @@
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe.config
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignColors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\de\MahApps.Metro.resources.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.baml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\App.g.cs
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro_MarkupCompile.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.g.resources
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.Properties.Resources.resources
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CopyComplete
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe.config
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignColors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\de\MahApps.Metro.resources.dll
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.baml
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\App.g.cs
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro_MarkupCompile.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.g.resources
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.Properties.Resources.resources
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CopyComplete
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\source\repos\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe.config
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignColors.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\de\MahApps.Metro.resources.dll
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.baml
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\App.g.cs
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro_MarkupCompile.cache
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.g.resources
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.Properties.Resources.resources
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CopyComplete
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.exe
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.pdb
+C:\Users\Admin\Desktop\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.AssemblyReference.cache
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.baml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\MainWindow.g.cs
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\App.g.cs
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro_MarkupCompile.cache
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.g.resources
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.Properties.Resources.resources
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.GenerateResource.cache
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.GeneratedMSBuildEditorConfig.editorconfig
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CoreCompileInputs.cache
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe.config
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.exe
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\HardwareUtilityPro.pdb
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignColors.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.ComponentModel.Annotations.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\CommunityToolkit.Mvvm.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.pdb
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\ControlzEx.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.pdb
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MahApps.Metro.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\MaterialDesignThemes.Wpf.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Microsoft.Xaml.Behaviors.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\Newtonsoft.Json.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Buffers.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.IO.Ports.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Memory.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Numerics.Vectors.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\bin\Debug\de\MahApps.Metro.resources.dll
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.csproj.CopyComplete
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.exe
+D:\MY FOLDER APP\HardwareUtilityPro\HardwareUtilityPro\HardwareUtilityPro\obj\Debug\HardwareUtilityPro.pdb

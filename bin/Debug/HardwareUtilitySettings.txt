@@ -1,0 +1,3 @@
+TcpClientIP=192.168.1.177
+TcpClientPort=23
+TcpServerPort=1001

@@ -1,0 +1,183 @@
+[14:10:35] Application Started
+[14:32:59] CPU: Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz (Cores: 2, Threads: 4)
+[14:32:59] RAM: 8 GB
+[14:32:59] Disk: C:\ 276GB (Free: 93GB) D:\ 199GB (Free: 131GB) E:\ 58GB (Free: 58GB)
+[14:32:59] Network: 5/8 adapters active
+[14:32:59] OS: Microsoft Windows NT 6.2.9200.0
+[14:32:59] Hardware validation initialized
+[14:32:59] Application Started
+[14:36:47] CPU: Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz (Cores: 2, Threads: 4)
+[14:36:47] RAM: 8 GB
+[14:36:47] Disk: C:\ 276GB (Free: 93GB) D:\ 199GB (Free: 131GB) E:\ 58GB (Free: 58GB)
+[14:36:47] Network: 5/8 adapters active
+[14:36:47] OS: Microsoft Windows NT 6.2.9200.0
+[14:36:47] Hardware validation initialized
+[14:36:47] Application Started
+[15:19:04] CPU: Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz (Cores: 2, Threads: 4)
+[15:19:05] RAM: 8 GB
+[15:19:05] Disk: C:\ 276GB (Free: 93GB) D:\ 199GB (Free: 131GB) E:\ 58GB (Free: 58GB)
+[15:19:05] Network: 4/8 adapters active
+[15:19:05] OS: Microsoft Windows NT 6.2.9200.0
+[15:19:05] Hardware validation initialized
+[15:19:05] Application Started
+[15:19:42] Auto-reconnect enabled
+[15:19:47] Auto-reconnect disabled
+[15:25:09] Warning: High CPU usage (100.0%)
+[15:26:10] Warning: High CPU usage (100.0%)
+[15:43:31] CPU: Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz (Cores: 2, Threads: 4)
+[15:43:31] RAM: 8 GB
+[15:43:31] Disk: C:\ 276GB (Free: 93GB) D:\ 199GB (Free: 131GB) E:\ 58GB (Free: 58GB)
+[15:43:31] Network: 4/8 adapters active
+[15:43:31] OS: Microsoft Windows NT 6.2.9200.0
+[15:43:31] Hardware validation initialized
+[15:43:31] Application Started
+[15:47:41] CPU: Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz (Cores: 2, Threads: 4)
+[15:47:41] RAM: 8 GB
+[15:47:41] Disk: C:\ 276GB (Free: 93GB) D:\ 199GB (Free: 131GB) E:\ 58GB (Free: 58GB)
+[15:47:41] Network: 4/8 adapters active
+[15:47:41] OS: Microsoft Windows NT 6.2.9200.0
+[15:47:41] Hardware validation initialized
+[15:47:41] Application Started
+[15:49:44] Scanning network...
+[15:49:44] Scanning subnet: 172.28.160.*
+[15:49:48] Found device: 172.28.160.1 - DESKTOP-V0A7RR5
+[15:49:51] Scan completed. Found 1 devices.
+[15:49:51] Device list exported to CSV: DeviceList_20260713_154951.csv
+[15:49:51] Scan completed
+[10:18:02] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[10:18:02] RAM: 16 GB
+[10:18:02] Disk: C:\ 275GB (Free: 95GB) D:\ 199GB (Free: 137GB)
+[10:18:02] Network: 3/6 adapters active
+[10:18:02] OS: Microsoft Windows NT 6.2.9200.0
+[10:18:02] Hardware validation initialized
+[10:18:02] Application Started
+[10:37:42] Warning: High CPU usage (94.9%)
+[11:09:04] Warning: High CPU usage (100.0%)
+[15:49:08] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[15:49:08] RAM: 16 GB
+[15:49:08] Disk: C:\ 275GB (Free: 93GB) D:\ 199GB (Free: 127GB) E:\ 58GB (Free: 58GB)
+[15:49:08] Network: 3/6 adapters active
+[15:49:08] OS: Microsoft Windows NT 6.2.9200.0
+[15:49:08] Hardware validation initialized
+[15:49:08] Application Started
+[15:50:37] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[15:50:37] RAM: 16 GB
+[15:50:37] Disk: C:\ 275GB (Free: 93GB) D:\ 199GB (Free: 127GB) E:\ 58GB (Free: 58GB)
+[15:50:37] Network: 2/5 adapters active
+[15:50:37] OS: Microsoft Windows NT 6.2.9200.0
+[15:50:37] Hardware validation initialized
+[15:50:37] Application Started
+[16:13:25] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[16:13:25] RAM: 16 GB
+[16:13:25] Disk: C:\ 275GB (Free: 91GB) D:\ 199GB (Free: 127GB) E:\ 58GB (Free: 58GB)
+[16:13:25] Network: 1/5 adapters active
+[16:13:25] OS: Microsoft Windows NT 6.2.9200.0
+[16:13:25] Hardware validation initialized
+[16:13:25] Application Started
+[11:29:01] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[11:29:01] RAM: 16 GB
+[11:29:01] Disk: C:\ 275GB (Free: 91GB) D:\ 199GB (Free: 126GB) E:\ 58GB (Free: 58GB)
+[11:29:01] Network: 2/5 adapters active
+[11:29:01] OS: Microsoft Windows NT 6.2.9200.0
+[11:29:01] Hardware validation initialized
+[11:29:01] Application Started
+[16:28:09] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[16:28:09] RAM: 16 GB
+[16:28:09] Disk: C:\ 275GB (Free: 81GB) D:\ 199GB (Free: 126GB) E:\ 58GB (Free: 58GB)
+[16:28:09] Network: 2/5 adapters active
+[16:28:09] OS: Microsoft Windows NT 6.2.9200.0
+[16:28:09] Hardware validation initialized
+[16:28:09] Application Started
+[11:05:50] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (Cores: 4, Threads: 8)
+[11:05:50] RAM: 16 GB
+[11:05:50] Disk: C:\ 275GB (Free: 73GB) D:\ 199GB (Free: 122GB) E:\ 58GB (Free: 58GB)
+[11:05:50] Network: 2/5 adapters active
+[11:05:50] OS: Microsoft Windows NT 6.2.9200.0
+[11:05:50] Hardware validation initialized
+[11:05:50] Application Started
+[11:05:57] Scanning network...
+[11:05:57] Scanning subnet: 192.168.1.*
+[11:06:02] Found device: 192.168.1.1 - Device_192_168_1_1
+[11:06:03] Found device: 192.168.1.90 - DESKTOP-UTNN54E
+[11:06:03] Found device: 192.168.1.59 - NPIC08A7D
+[11:06:04] Found device: 192.168.1.126 - DESKTOP-KVLTQQK.local
+[11:06:05] Found device: 192.168.1.106 - DESKTOP-FQRKUTS.local
+[11:06:06] Found device: 192.168.1.148 - DESKTOP-KCFGL2N.local
+[11:06:07] Found device: 192.168.1.112 - DESKTOP-UEVFQHQ.local
+[11:06:08] Found device: 192.168.1.132 - DESKTOP-MQCLEGD.local
+[11:06:09] Scan completed. Found 8 devices.
+[11:06:09] Device list exported to CSV: DeviceList_20261005_110609.csv
+[11:06:09] Scan completed
+[11:14:31] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[11:14:31] RAM: 15 GB
+[11:14:31] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[11:14:31] Network: 2/5 active
+[11:14:31] OS: Microsoft Windows NT 6.2.9200.0
+[11:14:31] Application Started
+[11:14:31] Hercules-compatible mode active
+[11:14:35] Scanning network...
+[11:14:35] Scanning 192.168.1.1-254
+[11:14:38] Scan completed
+[11:29:37] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[11:29:37] RAM: 15 GB
+[11:29:37] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[11:29:37] Network: 2/5 active
+[11:29:37] OS: Microsoft Windows NT 6.2.9200.0
+[11:29:37] Application Started
+[11:29:37] Hercules-compatible mode active
+[11:29:41] Device list cleared
+[11:29:42] Device list cleared
+[11:29:44] Scanning network...
+[11:29:44] Scanning 192.168.1.1-254
+[11:29:47] Scan completed
+[11:29:53] Default settings restored
+[11:30:10] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 192.168.1.200:5000
+[10:36:53] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[10:36:53] RAM: 15 GB
+[10:36:53] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[10:36:53] Network: 1/5 active
+[10:36:53] OS: Microsoft Windows NT 6.2.9200.0
+[10:36:53] Application Started
+[10:36:53] Hercules-compatible mode active
+[09:15:08] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[09:15:08] RAM: 15 GB
+[09:15:08] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[09:15:08] Network: 3/6 active
+[09:15:08] OS: Microsoft Windows NT 6.2.9200.0
+[09:15:08] Application Started
+[09:15:08] Hercules-compatible mode active
+[10:48:45] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[10:48:45] RAM: 15 GB
+[10:48:45] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[10:48:45] Network: 3/6 active
+[10:48:45] OS: Microsoft Windows NT 6.2.9200.0
+[10:48:45] Application Started
+[10:48:45] Hercules-compatible mode active
+[15:37:13] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[15:37:13] RAM: 15 GB
+[15:37:13] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[15:37:13] Network: 2/6 active
+[15:37:13] OS: Microsoft Windows NT 6.2.9200.0
+[15:37:13] Application Started
+[15:37:13] Hercules-compatible mode active
+[09:13:38] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[09:13:38] RAM: 15 GB
+[09:13:38] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[09:13:38] Network: 3/6 active
+[09:13:38] OS: Microsoft Windows NT 6.2.9200.0
+[09:13:38] Application Started
+[09:13:38] Hercules-compatible mode active
+[10:50:50] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[10:50:50] RAM: 15 GB
+[10:50:50] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[10:50:50] Network: 2/6 active
+[10:50:50] OS: Microsoft Windows NT 6.2.9200.0
+[10:50:50] Application Started
+[10:50:50] Hercules-compatible mode active
+[12:16:25] CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz (C:4 T:8)
+[12:16:25] RAM: 15 GB
+[12:16:25] Disk: C:\ 275GB D:\ 199GB E:\ 58GB
+[12:16:25] Network: 3/6 active
+[12:16:25] OS: Microsoft Windows NT 6.2.9200.0
+[12:16:25] Application Started
+[12:16:25] Hercules-compatible mode active
